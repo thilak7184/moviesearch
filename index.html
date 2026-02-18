@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie Search App</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+  <h1>🎬 Movie <span>Search</span></h1>
+  <p>Search any movie instantly</p>
+</div>
+
+<div class="main">
+
+  <div class="search-wrap">
+    <div class="search-box" id="search-box">
+      🔍
+      <input class="search-input" id="search-input" type="text" placeholder="Search movie..."/>
+    </div>
+    <button class="search-btn" onclick="searchMovie()">Search</button>
+  </div>
+
+  <div class="loading" id="loading">
+    <div class="spinner"></div>
+    <p style="margin-top:10px;color:#666">Searching...</p>
+  </div>
+
+  <div class="default-state" id="default-state">
+    <h3>Search Any Movie</h3>
+    <p>Type a movie name above</p>
+  </div>
+
+  <div class="movie-card" id="movie-card">
+    <div class="movie-top">
+      <img class="movie-poster" id="m-poster"/>
+      <div class="movie-info">
+        <div class="movie-title" id="m-title">—</div>
+        <div class="movie-plot" id="m-plot">—</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
